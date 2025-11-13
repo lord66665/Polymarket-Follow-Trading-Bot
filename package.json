@@ -1,0 +1,31 @@
+{
+  "name": "our-copy-trading-bot",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc --pretty",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "clean": "rm -rf dist",
+    "test": "echo \"暂未编写自动化测试\" && exit 0",
+    "recent": "ts-node src/scripts/recentTrades.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@polymarket/clob-client": "^4.14.0",
+    "@polymarket/order-utils": "^2.1.0",
+    "@polymarket/builder-relayer-client": "latest",
+    "@polymarket/builder-signing-sdk": "latest",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "ethers": "^5.7.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
